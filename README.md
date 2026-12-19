@@ -1,2 +1,47 @@
-# Starfall-Release
-Starfall｜星落　《星落城的晚風》Windows 體驗版下載分流與問題回報
+# Starfall｜星落
+
+## 星落城的晚風
+
+[版本下載](https://github.com/CURT0509/Starfall-Release/releases)　·　[問題回報](https://github.com/CURT0509/Starfall-Release/issues)　·　[聯絡製作團隊](mailto:starfall.project.tw@gmail.com)
+
+日光從鐘樓移到水面，窗燈一盞盞亮起。等夜深了，偶爾抬頭看看天空。
+
+《星落城的晚風》是 Starfall 的第一款動態桌布。**Windows 10／11 x64，免安裝，首作永久免費、完整開放。**
+
+- 讓城市隨當地時間換上晨光、晚霞與星夜，也可以用「一分鐘看一天」欣賞光影變化。
+- 在桌面上看水波、飛鳥與居民的日常，或進入全螢幕，靜靜等一場流星雨。
+- 開啟原創配樂〈風過鐘樓〉，也可以保留安靜的桌面。第一次啟動預設靜音。
+
+## 下載與開始
+
+1. 開放下載後，請到 [Releases](https://github.com/CURT0509/Starfall-Release/releases)，在最新版本的 **Assets** 選擇以 `StarfallEvening-` 開頭的 Windows x64 ZIP。GitHub 自動產生的 `Source code` 壓縮檔不包含播放器。
+2. 將 ZIP 完整解壓縮到可寫入的資料夾，讓 `StarfallEvening.exe` 和 `Evening.sfp` 放在一起。
+3. 開啟 `StarfallEvening.exe`，選擇「視窗預覽」或「全螢幕模式」。按下「套用桌布」才會更換桌面。
+
+更新前請先結束播放器，保留原本的 `Profile` 資料夾，就能帶著偏好和回憶搬到新版本。
+
+## 基本操作
+
+| 操作 | 方法 |
+| --- | --- |
+| 進入或離開全螢幕 | `F11` |
+| 返回上一個畫面 | `Esc` |
+| 暫停或繼續播放 | 在視窗預覽或全螢幕按空白鍵 |
+| 開啟設定 | 在視窗預覽按 `S`，或點選通知區域的星落圖示 |
+| 調整配樂 | 在「背景音樂」開啟音樂及調整音量 |
+| 結束播放 | 從通知區域的星落圖示選擇「結束並還原桌面」 |
+
+## 問題回報與感想交流
+
+遇到異常時，請先到 [Issues](https://github.com/CURT0509/Starfall-Release/issues) 搜尋相同情況。若沒有相關紀錄，請登入 GitHub [新增問題](https://github.com/CURT0509/Starfall-Release/issues/new)，簡單寫下發生前的操作、預期結果和實際情況。
+
+方便的話，也可以附上播放器版本、Windows 版本、顯示卡型號、螢幕解析度與縮放比例。聲音問題可補充音效裝置和發生時間點。以上環境資訊皆為選填。
+
+Issues 的內容會公開。請先遮住截圖中的個人資料，避免上傳設定檔或整份 `Profile`。若需要私下聯絡或想分享感想，歡迎來信 [starfall.project.tw@gmail.com](mailto:starfall.project.tw@gmail.com)。
+
+這裡只提供版本下載與問題回報。播放器原始碼、原畫與音樂製作檔皆未公開。
+
+---
+
+© 2026 DU WEI JR (CURT)  
+Created by Starfall Project
