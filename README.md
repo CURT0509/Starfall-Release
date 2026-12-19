@@ -2,7 +2,7 @@
 
 ## 星落城的晚風
 
-[版本下載](https://github.com/CURT0509/Starfall-Release/releases)　·　[問題回報](https://github.com/CURT0509/Starfall-Release/issues)　·　[聯絡製作團隊](mailto:starfall.project.tw@gmail.com)
+[下載 Windows x64 版](https://github.com/CURT0509/Starfall-Release/releases/download/v1.0.3/StarfallEvening-1.0.3-win-x64-GitHub.zip)　·　[問題回報](https://github.com/CURT0509/Starfall-Release/issues)　·　[聯絡製作團隊](mailto:starfall.project.tw@gmail.com)
 
 日光從鐘樓移到水面，窗燈一盞盞亮起。等夜深了，偶爾抬頭看看天空。
 
@@ -14,11 +14,11 @@
 
 ## 下載與開始
 
-1. 開放下載後，請到 [Releases](https://github.com/CURT0509/Starfall-Release/releases)，在最新版本的 **Assets** 選擇以 `StarfallEvening-` 開頭的 Windows x64 ZIP。GitHub 自動產生的 `Source code` 壓縮檔不包含播放器。
+1. 下載 [1.0.3 版的 Windows x64 ZIP](https://github.com/CURT0509/Starfall-Release/releases/download/v1.0.3/StarfallEvening-1.0.3-win-x64-GitHub.zip)，或到 [版本發行頁](https://github.com/CURT0509/Starfall-Release/releases/latest) 查看更新內容和 SHA-256。GitHub 自動產生的 `Source code` 壓縮檔不包含播放器。
 2. 將 ZIP 完整解壓縮到可寫入的資料夾，讓 `StarfallEvening.exe` 和 `Evening.sfp` 放在一起。
 3. 開啟 `StarfallEvening.exe`，選擇「視窗預覽」或「全螢幕模式」。按下「套用桌布」才會更換桌面。
 
-更新前請先結束播放器，保留原本的 `Profile` 資料夾，就能帶著偏好和回憶搬到新版本。
+本版未數位簽署。更新前請先結束播放器，保留原本的 `Profile` 資料夾，就能帶著偏好和回憶搬到新版本。
 
 ## 基本操作
 
@@ -29,7 +29,7 @@
 | 暫停或繼續播放 | 在視窗預覽或全螢幕按空白鍵 |
 | 開啟設定 | 在視窗預覽按 `S`，或點選通知區域的星落圖示 |
 | 調整配樂 | 在「背景音樂」開啟音樂及調整音量 |
-| 結束播放 | 從通知區域的星落圖示選擇「結束並還原桌面」 |
+| 結束播放 | 從通知區域的星落圖示選擇「結束並還原桌面（體驗版）」 |
 
 ## 問題回報與感想交流
 
