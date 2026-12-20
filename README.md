@@ -2,7 +2,7 @@
 
 ## 星落城的晚風
 
-[下載 Windows x64 版](https://github.com/CURT0509/Starfall-Release/releases/download/v1.0.4/StarfallEvening-1.0.4-win-x64-GitHub.zip)　·　[問題回報](https://github.com/CURT0509/Starfall-Release/issues)　·　[聯絡製作團隊](mailto:starfall.project.tw@gmail.com)
+[下載 Windows x64 版](https://github.com/CURT0509/Starfall-Release/releases/download/v1.0.5/StarfallEvening-1.0.5-win-x64-GitHub.zip)　·　[問題回報](https://github.com/CURT0509/Starfall-Release/issues)　·　[聯絡製作團隊](mailto:starfall.project.tw@gmail.com)
 
 日光從鐘樓移到水面，窗燈一盞盞亮起。等夜深了，偶爾抬頭看看天空。
 
@@ -12,13 +12,17 @@
 - 在桌面上看水波、飛鳥與居民的日常，或進入全螢幕，靜靜等一場流星雨。
 - 開啟原創配樂〈風過鐘樓〉，也可以保留安靜的桌面。第一次啟動預設靜音。
 
-### 1.0.4 版說明
+### 1.0.5 版說明
+
+改善部分場景的事件時序、系統匣與桌布庫提示，並保留舊版進度。從「版本更新」可手動檢查，或自行勾選每 7 天向 GitHub 檢查一次。預設關閉，不會自動下載或安裝。
+
+請先從系統匣結束舊版，將新版完整解壓縮到新資料夾。第一次開啟前，將舊版的 Profile 資料夾整個複製到新版 StarfallEvening.exe 旁。
 
 首次開啟會依 Windows 顯示語言選擇繁體中文或英文，從控制面板或通知區選「繁中 / EN」即可立即切換。選擇會保存在本機。壓縮檔內附中英文說明。
 
 ## 下載與開始
 
-1. 下載 [1.0.4 版的 Windows x64 ZIP](https://github.com/CURT0509/Starfall-Release/releases/download/v1.0.4/StarfallEvening-1.0.4-win-x64-GitHub.zip)，或到 [版本發行頁](https://github.com/CURT0509/Starfall-Release/releases/latest) 查看更新內容和 SHA-256。GitHub 自動產生的 `Source code` 壓縮檔不包含播放器。
+1. 下載 [1.0.5 版的 Windows x64 ZIP](https://github.com/CURT0509/Starfall-Release/releases/download/v1.0.5/StarfallEvening-1.0.5-win-x64-GitHub.zip)，或到 [版本發行頁](https://github.com/CURT0509/Starfall-Release/releases/latest) 查看更新內容和 SHA-256。GitHub 自動產生的 `Source code` 壓縮檔不包含播放器。
 2. 將 ZIP 完整解壓縮到可寫入的資料夾，讓 `StarfallEvening.exe` 和 `Evening.sfp` 放在一起。
 3. 開啟 `StarfallEvening.exe`，選擇「視窗預覽」或「全螢幕模式」。按下「套用桌布」才會更換桌面。
 
@@ -45,11 +49,15 @@ Issues 的內容會公開。請先遮住截圖中的個人資料，避免上傳�
 
 這裡只提供版本下載與問題回報。播放器原始碼、原畫與音樂製作檔皆未公開。
 
-## Evening Breeze of Starfall Town · v1.0.4
+## Evening Breeze of Starfall Town · v1.0.5
 
 Free forever · Windows 10 / 11 x64 · Portable
 
-Download [StarfallEvening-1.0.4-win-x64-GitHub.zip](https://github.com/CURT0509/Starfall-Release/releases/download/v1.0.4/StarfallEvening-1.0.4-win-x64-GitHub.zip), extract it and run `StarfallEvening.exe`. Choose **Window Preview** or **Apply Wallpaper**. Exit via **Exit & Restore Desktop (Trial)** in the system tray. Keep your `Profile` when upgrading. This build is unsigned.
+Download [StarfallEvening-1.0.5-win-x64-GitHub.zip](https://github.com/CURT0509/Starfall-Release/releases/download/v1.0.5/StarfallEvening-1.0.5-win-x64-GitHub.zip), extract it and run `StarfallEvening.exe`. Choose **Window Preview** or **Apply Wallpaper**. Exit via **Exit & Restore Desktop (Trial)** in the system tray. Keep your `Profile` when upgrading. This build is unsigned.
+
+Improved scene timing, tray and library notifications, and compatibility with saved settings. Under Updates, check GitHub manually or opt in to weekly checks. Automatic checks are off by default. Nothing is downloaded or installed automatically.
+
+Exit the old player from the system tray and extract the new ZIP into a new folder. Before launching, copy the entire old Profile folder next to the new StarfallEvening.exe.
 
 Windows display language determines the first launch language. Switch between Traditional Chinese and English with **繁中 / EN** in the control panel or tray menu. Your choice is saved locally. See README-English.txt in the ZIP.
 
