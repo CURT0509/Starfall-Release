@@ -2,7 +2,7 @@
 
 ## 星落城的晚風
 
-[下載 Windows x64 版](https://github.com/CURT0509/Starfall-Release/releases/download/v1.0.6/StarfallEvening-1.0.6-win-x64-GitHub.zip)　·　[問題回報](https://github.com/CURT0509/Starfall-Release/issues)　·　[聯絡製作團隊](mailto:starfall.project.tw@gmail.com)
+[下載 Windows x64 版](https://github.com/CURT0509/Starfall-Release/releases/download/v1.0.7/StarfallEvening-1.0.7-win-x64-GitHub.zip)　·　[問題回報](https://github.com/CURT0509/Starfall-Release/issues)　·　[聯絡製作團隊](mailto:starfall.project.tw@gmail.com)
 
 日光從鐘樓移到水面，窗燈一盞盞亮起。等夜深了，偶爾抬頭看看天空。
 
@@ -12,9 +12,9 @@
 - 在桌面上看水波、飛鳥與居民的日常，或進入全螢幕，靜靜等一場流星雨。
 - 開啟原創配樂〈風過鐘樓〉，也可以保留安靜的桌面。第一次啟動預設靜音。
 
-### 1.0.6 版說明
+### 1.0.7 版說明
 
-修正部分顯示卡在套用桌布時，日光偶爾閃爍的問題。改善切換螢幕或恢復顯示時的穩定性。
+「畫面與效能」新增六種畫質檔位，會依顯示卡建議適合的畫質。切換「動態桌布」與「省記憶體」會保留顯示卡和畫質，調整完成後按「套用設定」儲存。
 
 從「版本更新」可手動檢查，或自行勾選每 7 天向 GitHub 檢查一次。預設關閉，不會自動下載或安裝。
 
@@ -24,7 +24,7 @@
 
 ## 下載與開始
 
-1. 下載 [1.0.6 版的 Windows x64 ZIP](https://github.com/CURT0509/Starfall-Release/releases/download/v1.0.6/StarfallEvening-1.0.6-win-x64-GitHub.zip)，或到 [版本發行頁](https://github.com/CURT0509/Starfall-Release/releases/latest) 查看更新內容和 SHA-256。GitHub 自動產生的 `Source code` 壓縮檔不包含播放器。
+1. 下載 [1.0.7 版的 Windows x64 ZIP](https://github.com/CURT0509/Starfall-Release/releases/download/v1.0.7/StarfallEvening-1.0.7-win-x64-GitHub.zip)，或到 [版本發行頁](https://github.com/CURT0509/Starfall-Release/releases/latest) 查看更新內容和 SHA-256。GitHub 自動產生的 `Source code` 壓縮檔不包含播放器。
 2. 將 ZIP 完整解壓縮到可寫入的資料夾，讓 `StarfallEvening.exe` 和 `Evening.sfp` 放在一起。
 3. 開啟 `StarfallEvening.exe`，選擇「視窗預覽」或「全螢幕模式」。按下「套用桌布」才會更換桌面。
 
@@ -51,13 +51,13 @@ Issues 的內容會公開。請先遮住截圖中的個人資料，避免上傳�
 
 這裡只提供版本下載與問題回報。播放器原始碼、原畫與音樂製作檔皆未公開。
 
-## Evening Breeze of Starfall Town · v1.0.6
+## Evening Breeze of Starfall Town · v1.0.7
 
 Free forever · Windows 10 / 11 x64 · Portable
 
-Download [StarfallEvening-1.0.6-win-x64-GitHub.zip](https://github.com/CURT0509/Starfall-Release/releases/download/v1.0.6/StarfallEvening-1.0.6-win-x64-GitHub.zip), extract it and run `StarfallEvening.exe`. Choose **Window Preview** or **Apply Wallpaper**. Exit via **Exit & Restore Desktop (Trial)** in the system tray. Keep your `Profile` when upgrading. This build is unsigned.
+Download [StarfallEvening-1.0.7-win-x64-GitHub.zip](https://github.com/CURT0509/Starfall-Release/releases/download/v1.0.7/StarfallEvening-1.0.7-win-x64-GitHub.zip), extract it and run `StarfallEvening.exe`. Choose **Window Preview** or **Apply Wallpaper**. Exit via **Exit & Restore Desktop (Trial)** in the system tray. Keep your `Profile` when upgrading. This build is unsigned.
 
-Fixed occasional sunlight flicker on some graphics cards when the wallpaper is active. Improved stability when switching displays or waking the screen.
+Graphics now offers six quality presets and a recommendation for your GPU. Switching between Animated and Save memory preserves your GPU and quality choices. Click Apply to save.
 
 Under Updates, check GitHub manually or opt in to weekly checks. Automatic checks are off by default. Nothing is downloaded or installed automatically.
 
